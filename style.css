@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+/* Chat Container */
+.chat-box{
+    width:360px;
+    height:600px;
+    background:#111827;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* Header */
+.chat-header{
+    padding:16px;
+    background:#1f2933;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    border-bottom:1px solid #2a3441;
+}
+
+.avatar{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:linear-gradient(45deg,#6366f1,#8b5cf6);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-weight:bold;
+}
+
+.header-text h3{
+    font-size:16px;
+    color:#fff;
+}
+
+.header-text span{
+    font-size:12px;
+    color:#22c55e;
+}
+
+/* Messages */
+.chat-body{
+    flex:1;
+    padding:16px;
+    overflow-y:auto;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+/* Message Bubble */
+.msg{
+    max-width:75%;
+    padding:10px 14px;
+    font-size:14px;
+    line-height:1.4;
+}
+
+/* Incoming */
+.msg.left{
+    align-self:flex-start;
+    background:#1f2937;
+    color:#e5e7eb;
+    border-radius:12px 12px 12px 4px;
+}
+
+/* Outgoing */
+.msg.right{
+    align-self:flex-end;
+    background:linear-gradient(135deg,#6366f1,#8b5cf6);
+    color:white;
+    border-radius:12px 12px 4px 12px;
+}
+
+/* Footer */
+.chat-footer{
+    padding:12px;
+    background:#1f2933;
+    display:flex;
+    gap:10px;
+    border-top:1px solid #2a3441;
+}
+
+.chat-footer input{
+    flex:1;
+    padding:10px 14px;
+    border:none;
+    outline:none;
+    border-radius:20px;
+    background:#111827;
+    color:#fff;
+}
+
+.send-btn{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+    background:linear-gradient(135deg,#6366f1,#8b5cf6);
+    color:white;
+    font-size:16px;
+}
